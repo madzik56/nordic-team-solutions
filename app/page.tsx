@@ -38,12 +38,13 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-10"></div>
+        <div className="absolute inset-0 bg-[url('/images/hero-team.jpg')] bg-cover bg-center opacity-20"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-blue-900 via-blue-900/95 to-blue-900/70"></div>
         <div className="absolute top-20 right-0 w-96 h-96 bg-orange-500/20 rounded-full blur-3xl"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight animate-fade-in">
                 Vi finner de beste
                 <span className="text-orange-400"> medarbeiderne</span> for din bedrift
               </h1>
@@ -52,10 +53,10 @@ export default function Home() {
                 Rask levering, kvalifiserte kandidater.
               </p>
               <div className="mt-10 flex flex-col sm:flex-row gap-4">
-                <a href="#kontakt" className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-lg font-semibold text-lg transition text-center">
+                <a href="#kontakt" className="bg-orange-500 hover:bg-orange-600 hover:scale-105 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 text-center shadow-lg shadow-orange-500/30">
                   Jeg trenger medarbeidere
                 </a>
-                <a href="#jobbsoker" className="bg-white/10 hover:bg-white/20 text-white px-8 py-4 rounded-lg font-semibold text-lg transition border border-white/30 text-center">
+                <a href="#jobbsoker" className="bg-white/10 hover:bg-white/20 text-white px-8 py-4 rounded-lg font-semibold text-lg transition border border-white/30 text-center backdrop-blur-sm">
                   Jeg søker jobb
                 </a>
               </div>
@@ -79,37 +80,11 @@ export default function Home() {
             <div className="hidden md:block">
               <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-orange-500 to-orange-600 rounded-2xl transform rotate-3"></div>
-                <div className="relative bg-white p-8 rounded-2xl shadow-2xl">
-                  <div className="text-center mb-6">
-                    <div className="w-16 h-16 bg-blue-900 rounded-full flex items-center justify-center mx-auto mb-4">
-                      <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-                      </svg>
-                    </div>
-                    <h3 className="text-xl font-bold text-gray-900">Rask respons</h3>
-                    <p className="text-gray-600 mt-2">Vi kontakter deg innen 24 timer</p>
-                  </div>
-                  <div className="space-y-3">
-                    <div className="flex items-center space-x-3 text-gray-700">
-                      <svg className="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                      <span>Kvalifiserte kandidater</span>
-                    </div>
-                    <div className="flex items-center space-x-3 text-gray-700">
-                      <svg className="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                      <span>Fleksibel bemanning</span>
-                    </div>
-                    <div className="flex items-center space-x-3 text-gray-700">
-                      <svg className="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                      <span>Personlig oppfølging</span>
-                    </div>
-                  </div>
-                </div>
+                <img 
+                  src="/images/hero-team.jpg" 
+                  alt="Nordic Team Solutions team" 
+                  className="relative rounded-2xl shadow-2xl w-full h-80 object-cover hover:scale-105 transition-transform duration-500"
+                />
               </div>
             </div>
           </div>
@@ -188,18 +163,20 @@ export default function Home() {
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900">Bransjer vi betjener</h2>
             <p className="mt-4 text-xl text-gray-600">Erfaring fra mange sektorer</p>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { icon: '🏗️', name: 'Bygg og anlegg' },
-              { icon: '🚛', name: 'Transport og logistikk' },
-              { icon: '🏭', name: 'Industri' },
-              { icon: '🔧', name: 'Sveising og mekanikk' },
-              { icon: '🏢', name: 'Lager' },
-              { icon: '🧹', name: 'Renhold' },
+              { img: '/images/construction.jpg', name: 'Bygg og anlegg', desc: 'Tømrere, murere, malere' },
+              { img: '/images/warehouse.jpg', name: 'Lager og logistikk', desc: 'Truckførere, plukkere' },
+              { img: '/images/welder.jpg', name: 'Industri og sveising', desc: 'Sveisere, mekanikere' },
+              { img: '/images/hero-team.jpg', name: 'Prosjektteam', desc: 'Komplette arbeidslag' },
             ].map((industry, i) => (
-              <div key={i} className="bg-gray-50 p-6 rounded-xl text-center hover:bg-blue-50 hover:shadow-lg transition cursor-pointer">
-                <div className="text-4xl mb-3">{industry.icon}</div>
-                <div className="font-medium text-gray-900">{industry.name}</div>
+              <div key={i} className="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer">
+                <img src={industry.img} alt={industry.name} className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
+                  <div className="font-bold text-xl mb-1">{industry.name}</div>
+                  <div className="text-sm text-gray-300">{industry.desc}</div>
+                </div>
               </div>
             ))}
           </div>
